@@ -18,7 +18,7 @@ Read the app's message. Protected Windows locations, links, cloud-only placehold
 
 ## A folder moved or was renamed
 
-Use Browse to select its current location. Keep the hidden `.folder-glam` directory with the folder, because it contains icon assets and recovery metadata.
+Use Browse to select its current location. Keep the hidden `.folder-color-icon` directory with the folder, because it contains icon assets and recovery metadata.
 
 ## An imported image is not accepted
 

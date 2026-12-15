@@ -20,7 +20,7 @@ The app checks for conflicting external changes rather than silently replacing t
 
 ## Keep recovery files safe
 
-Styled folders contain a hidden `.folder-glam` directory with generated icon files and recovery metadata. Keep it with the folder when moving or copying the folder.
+Styled folders contain a hidden `.folder-color-icon` directory with generated icon files and recovery metadata. Keep it with the folder when moving or copying the folder.
 
 Use **Restore previous icon** before removing that hidden directory. Deleting it while its icon is active can break the icon and remove recovery information.
 

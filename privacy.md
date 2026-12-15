@@ -20,7 +20,7 @@ nav_order: 7
   <tbody>
     <tr><td>App settings</td><td>Appearance choices, saved looks, imported-image paths and styled-folder paths in <code>preferences.json</code>. Native theme preferences are kept in <code>native-ui.json</code>.</td></tr>
     <tr><td>Recovery history</td><td>Folder paths, original <code>desktop.ini</code> contents, relevant file attributes and recovery records used for Undo. Existing metadata may contain names, paths or comments.</td></tr>
-    <tr><td>Styled folders</td><td><code>desktop.ini</code> and a hidden <code>.folder-glam</code> directory containing generated ICO files and recovery metadata. Imported artwork can be embedded in the generated icons.</td></tr>
+    <tr><td>Styled folders</td><td><code>desktop.ini</code> and a hidden <code>.folder-color-icon</code> directory containing generated ICO files and recovery metadata. Imported artwork can be embedded in the generated icons.</td></tr>
   </tbody>
 </table>
 <p>Settings and recovery history normally live under <code>%LOCALAPPDATA%\3thousand30\FolderGlam</code>. Local settings and recovery records use Windows filesystem permissions and are not encrypted by Batch Folder Color and Icon.</p>
@@ -29,7 +29,7 @@ nav_order: 7
 <h2>Retention and your controls</h2>
 <p>Settings, history and generated icon assets remain until you remove them. Closing the app does not clear them. Restore can retain recovery data so the restore can be undone. Removing a folder from the styled-folder list does not remove its icon assets or earlier recovery records.</p>
 <p>To clear local preferences and Undo history, close the app and remove its local data directory above. This removes your ability to use that history. Removing the app does not automatically remove portable assets from styled folders.</p>
-<p>Use <strong>Restore previous icon</strong> before removing a folder's <code>.folder-glam</code> directory. Deleting it while its icon is active can break the icon and remove recovery information.</p>
+<p>Use <strong>Restore previous icon</strong> before removing a folder's <code>.folder-color-icon</code> directory. Deleting it while its icon is active can break the icon and remove recovery information.</p>
 <p>If folders or app data are backed up, shared or synchronized by Windows, OneDrive or another service, those services may copy the metadata and generated icons according to your settings. Batch Folder Color and Icon does not operate a cloud-sync service.</p>
 
 <h2>Microsoft components</h2>

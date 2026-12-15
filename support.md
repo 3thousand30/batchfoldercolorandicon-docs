@@ -20,6 +20,6 @@ Do not send confidential files, private folder paths or the app's recovery histo
 
 ## Before deleting recovery files
 
-Use **Restore previous icon** before removing a styled folder's hidden `.folder-glam` directory. Keep that directory with the folder when moving or copying it.
+Use **Restore previous icon** before removing a styled folder's hidden `.folder-color-icon` directory. Keep that directory with the folder when moving or copying it.
 
 See [Undo and Restore](undo-and-restore.html) and the [Privacy Policy](privacy.html).
