@@ -1,0 +1,20 @@
+remote_theme: just-the-docs/just-the-docs
+url: https://3thousand30.github.io
+baseurl: /batchfoldercolorandicon-docs
+title: Batch Folder Color and Icon
+description: Documentation, privacy policy and support for Batch Folder Color and Icon by 3thousand30.
+color_scheme: light
+nav_sort: order
+search_enabled: true
+logo: "https://3thousand30.github.io/batchfoldercolorandicon-docs/assets/images/logo.png"
+aux_links:
+  "Get on Microsoft Store": "https://apps.microsoft.com/detail/9MVQZQ55W9DT"
+aux_links_new_tab: true
+footer_content: >
+  &copy; 2026 <a href="https://3thousand30.com/folder-color-icon.html">Batch Folder Color and Icon</a> by
+  <a href="https://3thousand30.com">3thousand30</a>.
+  <a href="https://3thousand30.github.io/batchfoldercolorandicon-docs/support.html">Support</a>
+exclude:
+  - README.md
+  - LICENSE
+  - Helpers
